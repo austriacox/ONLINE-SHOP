@@ -1,0 +1,147 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: white;
+        }
+
+        .navbar .logo img {
+            height: 50px;
+            margin-right: 30px;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 100px; 
+        }
+
+        .navbar ul li a {
+            font-family: Tahoma;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: red;
+        }
+        .photo {
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            padding: 10px 10px;
+            
+            
+        }
+        .photo img {
+            width: 910px;
+            border-radius: 25px;
+        }
+        .photo img {
+        width: 910px;
+        border-radius: 25px;
+        transition: transform 0.3s, filter 0.3s;
+        }
+
+        .photo img:hover {
+            transform: scale(1.00);  
+            filter: brightness(1.1); 
+            cursor: pointer;        
+        }
+        .photo h1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+        .photo1 {
+            width: 100%;
+            height: 600px;
+            overflow: hidden;
+            position: relative; /* needed for absolute positioning inside */
+        }
+
+        .photo1 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Center hero-box */
+        .hero-box {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* centers perfectly */
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 40px;
+            width: 500px;
+            border-radius: 5px;
+            text-align: center; /* center content inside */
+        }
+
+        .hero-box h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero-box p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .hero-box button {
+            background: white;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .hero-box button:hover {
+            opacity: 0.85;
+        }
+        .button button {
+            position: absolute;
+            top: 145%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* centers perfectly */;
+            background: white;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+            
+        }
+        .button a {
+            color: black;
+            text-decoration: none;
+        }
+        .hero-box a {
+            color: black;
+            text-decoration: none;
+        }
+        
